@@ -1,0 +1,233 @@
+.title{
+background:linear-gradient(90deg,#38bdf8,#22c55e,#38bdf8);
+background-size:200%;
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+animation:shine 5s infinite linear;
+}
+
+@keyframes shine{
+0%{background-position:0%}
+100%{background-position:200%}
+}
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#0b1120;
+color:#e2e8f0;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:rgba(15,23,42,0.8);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:10;
+}
+
+.logo{
+font-size:26px;
+font-weight:700;
+color:#38bdf8;
+letter-spacing:2px;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+}
+
+.navbar ul li{
+margin-left:25px;
+}
+
+.navbar a{
+color:#e2e8f0;
+text-decoration:none;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#38bdf8;
+}
+
+
+/* HERO */
+
+.hero{
+height:600px;
+
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("/static/images/physics.jpg");
+
+background-size:cover;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:65px;
+color:#38bdf8;
+animation:fadeUp 1.2s ease;
+}
+
+.hero-content p{
+font-size:20px;
+margin:20px 0;
+animation:fadeUp 1.6s ease;
+}
+
+.btn{
+background:#38bdf8;
+padding:15px 40px;
+border-radius:8px;
+text-decoration:none;
+color:black;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0ea5e9;
+transform:scale(1.05);
+}
+
+
+/* SECTIONS */
+
+section{
+padding:90px 60px;
+text-align:center;
+}
+
+
+/* GLASS CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+padding:30px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+
+/* GALLERY */
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.gallery img{
+width:280px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+
+/* REGISTER BUTTON */
+
+.register-btn{
+background:#22c55e;
+padding:15px 40px;
+border:none;
+border-radius:8px;
+font-size:18px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.register-btn:hover{
+background:#16a34a;
+transform:scale(1.05);
+}
+
+
+/* RESULT */
+
+select{
+padding:12px;
+font-size:16px;
+border-radius:5px;
+border:none;
+}
+
+#resultBox{
+margin-top:25px;
+font-size:18px;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+.hero-logo{
+
+width:140px;
+margin-bottom:20px;
+animation:logoFloat 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+
+@keyframes logoFloat{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
